@@ -1,17 +1,6 @@
-OCS scripts are defined in the <ocs-data> HTML tag, which can be used in two ways:
+An eVN project should be written in to a file (i.e. `myNovel.evn`), and loaded by using the `data-evn` attribute in a <canvas> tag:
+```
+<canvas data-evn="myNovel.evn"></canvas>
+```
 
-**Inline script:**
-```
-<ocs-data>
-  [OCS Script goes here]
-</ocs-data>
-```
-Using the inline method is only recommended for testing purposes.
-A full script should be stored in the 'src' attribute:
-```
-<ocs-data src="files/myscript.ocs"></ocs-data>
-```
-And then store your OCS script in files/myscript.ocs.
-
-An OCS script must be a valid JSON object.
-You can check if your JSON has syntax errors [here](http://jsonlint.com/).
+The scripting language for eVN, eVNL, is documented [here].
